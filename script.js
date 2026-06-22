@@ -1,6 +1,5 @@
 const API_KEY = "f9caacb6f3ed78ecb37325173896724f";
 const listaPeliculas = [
-  "Lo que el viento se llevó",
   "American History X",
   "L.A. Confidential",
   "Conspiracy Theory",
@@ -18,7 +17,6 @@ const listaPeliculas = [
   "En bandeja de plata",
   "El secreto de sus ojos",
   "The client",
-  "The Adventures of Robin Hood",
   "Amsterdam",
   "La gran estafa americana",
   "La red social",
