@@ -8,7 +8,6 @@ const listaPeliculas = [
   "Dirty Dancing",
   "Sleepers",
   "39 escalones",
-  "Ni un pelo de tonto",
   "Beautiful Girls",
   "El talento de Mr. Ripley",
   "El show de Truman",
