@@ -1,11 +1,9 @@
 const API_KEY = "f9caacb6f3ed78ecb37325173896724f";
 const listaPeliculas = [
   "American History X",
-  "L.A. Confidential",
   "Conspiracy Theory",
   "Extraños en un tren",
   "Psicosis",
-  "Dirty Dancing",
   "Sleepers",
   "39 escalones",
   "Beautiful Girls",
@@ -17,7 +15,6 @@ const listaPeliculas = [
   "El secreto de sus ojos",
   "The client",
   "Amsterdam",
-  "La gran estafa americana",
   "La red social",
   "La sociedad de la nieve",
   "Un mundo perfecto",
